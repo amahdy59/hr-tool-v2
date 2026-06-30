@@ -71,7 +71,7 @@
   /* The default font weight for semi bold text. */
   --font-weight-semibold: 600;
   /* The color for focus rings, outlines, and other focus indicators. */
-  --ring: #2563EB;
+  --ring: #1E40AF;
   /* Small elevation shadow for cards, buttons, and modals. */
   --elevation-sm: 0px 1px 2px 0px rgba(33, 33, 33, 0.1);
   /* Large elevation shadow for prominent elements. */

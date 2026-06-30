@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Eye, EyeOff, Info, KeyRound, Zap, CheckCircle2, AlertCircle } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { AccessibilityPanel, AccessibilitySettings } from './AccessibilityPanel';
-import { RedesignInfoPage } from './RedesignInfoPage';
+import { RedesignInfoPage } from './RedesignInfoPage.tsx';
 import { useTranslation } from 'react-i18next';
 
 interface LoginProps {

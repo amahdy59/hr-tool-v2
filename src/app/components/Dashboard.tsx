@@ -775,11 +775,11 @@ export const Dashboard: React.FC<DashboardProps> = ({ onRequestLeave, onRequestM
         showInfoIcon={true}
         infoTooltip={isArabic ? 'اختر نوع الطلب المناسب للمتابعة' : 'Select the type of request to proceed'}
         message={
-          <div className="space-y-4 pt-1">
-            <div className="grid grid-cols-1 gap-3">
+          <div className="w-full">
+            <div className="grid grid-cols-1 gap-4">
               <Button
                 variant="outline"
-                className="w-full justify-between items-center text-foreground border border-border bg-card/40 hover:bg-muted/80 font-medium py-6 px-4 rounded-[var(--radius)] hover:border-primary/50 transition-all group cursor-pointer"
+                className="w-full justify-between items-center text-foreground border border-border bg-card/40 hover:bg-muted/80 font-medium p-5 rounded-[var(--radius)] hover:border-primary/50 transition-all group cursor-pointer focus-visible:ring-ring focus-visible:ring-2 focus-visible:outline-none"
                 onClick={() => {
                   setChooseRequestOpen(false);
                   onRequestLeave({
@@ -805,7 +805,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ onRequestLeave, onRequestM
               
               <Button
                 variant="outline"
-                className="w-full justify-between items-center text-foreground border border-border bg-card/40 hover:bg-muted/80 font-medium py-6 px-4 rounded-[var(--radius)] hover:border-primary/50 transition-all group cursor-pointer"
+                className="w-full justify-between items-center text-foreground border border-border bg-card/40 hover:bg-muted/80 font-medium p-5 rounded-[var(--radius)] hover:border-primary/50 transition-all group cursor-pointer focus-visible:ring-ring focus-visible:ring-2 focus-visible:outline-none"
                 onClick={() => {
                   setChooseRequestOpen(false);
                   onRequestMission({
